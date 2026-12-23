@@ -27,6 +27,12 @@ I believe that every match provides an opportunity to learn, evaluate and improv
 - **Report:** Match analysis, pitch report, historical statistics, team assessment, score projections and match prediction.
 - **Report format:** PDF
 
+ ### 2. India 🇮🇳 vs Sri Lanka 🇱🇰 – 2nd T20
+  **Date:** 19 December 2026
+- **Venue:** Cuttack
+- **Report:** Match analysis, pitch report, historical statistics, team assessment, score projections and match prediction.
+- **Report format:** PDF
+
 ## 🔍 My Analytical Approach
 
 - Pitch and weather assessment
